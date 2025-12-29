@@ -1,0 +1,17 @@
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\bin\Debug\net8.0-windows\project 01.exe
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\bin\Debug\net8.0-windows\project 01.deps.json
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\bin\Debug\net8.0-windows\project 01.runtimeconfig.json
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\bin\Debug\net8.0-windows\project 01.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\bin\Debug\net8.0-windows\project 01.pdb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project_01.Form1.resources
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project_01.Resources.resources
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.vbproj.GenerateResource.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.AssemblyInfoInputs.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.AssemblyInfo.vb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.vbproj.CoreCompileInputs.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\refint\project 01.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.pdb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\project 01.genruntimeconfig.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 01\project 01\obj\Debug\net8.0-windows\ref\project 01.dll

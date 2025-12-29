@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Gothama thero\\Desktop\\New folder (2)\\project 01\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2BB7EAC-F849-4241-A0C1-1C6AC07F7703}|project 01\\project 01.vbproj|c:\\users\\gothama thero\\desktop\\new folder (2)\\project 01\\project 01\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{E2BB7EAC-F849-4241-A0C1-1C6AC07F7703}|project 01\\project 01.vbproj|solutionrelative:project 01\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2BB7EAC-F849-4241-A0C1-1C6AC07F7703}|project 01\\project 01.vbproj|c:\\users\\gothama thero\\desktop\\new folder (2)\\project 01\\project 01\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{E2BB7EAC-F849-4241-A0C1-1C6AC07F7703}|project 01\\project 01.vbproj|solutionrelative:project 01\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.vb",
+              "DocumentMoniker": "C:\\Users\\Gothama thero\\Desktop\\New folder (2)\\project 01\\project 01\\Form1.vb",
+              "RelativeDocumentMoniker": "project 01\\Form1.vb",
+              "ToolTip": "C:\\Users\\Gothama thero\\Desktop\\New folder (2)\\project 01\\project 01\\Form1.vb",
+              "RelativeToolTip": "project 01\\Form1.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-17T15:14:34.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Gothama thero\\Desktop\\New folder (2)\\project 01\\project 01\\Form1.vb",
+              "RelativeDocumentMoniker": "project 01\\Form1.vb",
+              "ToolTip": "C:\\Users\\Gothama thero\\Desktop\\New folder (2)\\project 01\\project 01\\Form1.vb [Design]",
+              "RelativeToolTip": "project 01\\Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-11-17T14:42:33.36Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\bin\Debug\net8.0-windows\project 03.exe
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\bin\Debug\net8.0-windows\project 03.deps.json
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\bin\Debug\net8.0-windows\project 03.runtimeconfig.json
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\bin\Debug\net8.0-windows\project 03.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\bin\Debug\net8.0-windows\project 03.pdb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project_03.Form1.resources
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.vbproj.GenerateResource.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.AssemblyInfoInputs.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.AssemblyInfo.vb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.vbproj.CoreCompileInputs.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\refint\project 03.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.pdb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\project 03.genruntimeconfig.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 03\project 03\obj\Debug\net8.0-windows\ref\project 03.dll

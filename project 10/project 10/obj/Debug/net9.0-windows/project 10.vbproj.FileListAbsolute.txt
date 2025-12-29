@@ -1,0 +1,17 @@
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\bin\Debug\net9.0-windows\project 10.exe
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\bin\Debug\net9.0-windows\project 10.deps.json
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\bin\Debug\net9.0-windows\project 10.runtimeconfig.json
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\bin\Debug\net9.0-windows\project 10.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\bin\Debug\net9.0-windows\project 10.pdb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project_10.Form1.resources
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.vbproj.GenerateResource.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.AssemblyInfoInputs.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.AssemblyInfo.vb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.vbproj.CoreCompileInputs.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\refint\project 10.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.pdb
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project 10.genruntimeconfig.cache
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\ref\project 10.dll
+C:\Users\Gothama thero\Desktop\New folder (2)\project 10\project 10\obj\Debug\net9.0-windows\project_10.frmPizzaBase.resources
